@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BMI & Calorie Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="side">
+<h3>About BMI</h3>
+<p>BMI helps determine if your body weight is healthy.</p>
+<div class="category"> <h3>BMI Categories</h3> 
+    <p>Below 18.5 – Underweight</p> 
+    <p>18.5 – 24.9 – Normal</p>
+     <p>25 – 29.9 – Overweight</p> 
+     <p>30+ – Obese</p> </div>
+</div>
+
+<div class="card">
+
+<h2>BMI Calculator</h2>
+
+<input type="number" id="age" placeholder="Age">
+<input type="number" id="height" placeholder="Height (cm)">
+<input type="number" id="weight" placeholder="Weight (kg)">
+
+<select id="gender">
+<option value="male">Male</option>
+<option value="female">Female</option>
+</select>
+
+<select id="activity">
+<option value="1.2">Sedentary</option>
+<option value="1.375">Light Exercise</option>
+<option value="1.55">Moderate Exercise</option>
+<option value="1.725">Heavy Exercise</option>
+</select>
+
+<button onclick="calculate()">Calculate</button>
+
+<div class="result" id="result">Your results will appear here.</div>
+
+</div>
+
+</div>
+
+<script src="system.js"></script>
+
+</body>
+</html>
